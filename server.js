@@ -314,14 +314,19 @@ function startServer(port) {
     console.log(`==============================================================\n`);
 
     
-    // Automatically open Google Chrome / default browser cleanly when running locally
-    if (!process.env.K_SERVICE && process.env.NODE_ENV !== 'production') {
-      const { spawn } = require('child_process');
-      const url = `http://127.0.0.1:${port}`;
-      if (process.platform === 'win32') {
-        spawn('cmd', ['/c', 'start', '', url], { detached: true, stdio: 'ignore' }).unref();
-      } else {
-        spawn('open', [url], { detached: true, stdio: 'ignore' }).unref();
+    // Automatically open Google Chrome / default browser cleanly when running locally on desktop (Windows/Mac)
+    const isLocalDesktop = !process.env.K_SERVICE && !process.env.RENDER && !process.env.DOCKER && process.env.NODE_ENV !== 'production' && (process.platform === 'win32' || process.platform === 'darwin');
+    if (isLocalDesktop) {
+      try {
+        const { spawn } = require('child_process');
+        const url = `http://127.0.0.1:${port}`;
+        const cp = process.platform === 'win32' 
+          ? spawn('cmd', ['/c', 'start', '', url], { detached: true, stdio: 'ignore' })
+          : spawn('open', [url], { detached: true, stdio: 'ignore' });
+        cp.on('error', (err) => { /* ignore spawn errors in headless environments */ });
+        cp.unref();
+      } catch (e) {
+        // ignore errors if browser cannot be launched
       }
     }
   });
