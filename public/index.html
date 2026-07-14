@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinSphere | Monthly Expense & Budget Dashboard</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon"><i class="fa-solid fa-wallet"></i></div>
+        <div class="brand-text">
+          <h1>FinSphere <span>Dashboard</span></h1>
+          <p>Abhishek & Shrasti Monthly Financial Tracker</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn btn-icon" title="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="/api/export" class="btn btn-primary" id="export-btn" download>
+          <i class="fa-solid fa-file-excel"></i> Export to Excel (.xlsx)
+        </a>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs">
+      <button class="tab-btn active" data-target="tab-dashboard">
+        <i class="fa-solid fa-chart-pie"></i> Combined Dashboard
+      </button>
+      <button class="tab-btn" data-target="tab-monthly">
+        <i class="fa-solid fa-calendar-days"></i> Monthly Details
+      </button>
+      <button class="tab-btn" data-target="tab-savings">
+        <i class="fa-solid fa-piggy-bank"></i> Savings Tracker (2026+)
+      </button>
+      <button class="tab-btn" data-target="tab-add">
+        <i class="fa-solid fa-circle-plus"></i> Add / Edit Month
+      </button>
+    </nav>
+
+    <!-- Tab 1: Combined Main Dashboard -->
+    <section id="tab-dashboard" class="tab-content active">
+      <!-- Global Month-Wise Filter Bar -->
+      <div class="dashboard-filter-bar" style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 20px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <i class="fa-solid fa-filter" style="color: var(--primary-accent); font-size: 16px;"></i>
+          <label for="dashboard-month-filter" style="font-weight: 600; font-size: 14px; color: var(--text-color); margin: 0;">Report Timeframe (Month-Wise Filter):</label>
+          <select id="dashboard-month-filter" class="form-select" style="min-width: 220px; padding: 6px 12px; font-size: 14px; background: rgba(0,0,0,0.3); border-color: var(--border-color);">
+            <option value="ALL">All 2026+ Months (Cumulative)</option>
+          </select>
+        </div>
+        <div id="filter-status-badge" style="font-size: 13px; color: var(--text-muted); font-weight: 500;">
+          Showing: <strong style="color: var(--primary-accent);">All 2026+ Cumulative Data</strong>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card kpi-income">
+          <div class="kpi-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Total Cumulative Income</span>
+            <h2 id="kpi-total-income">₹0</h2>
+            <span class="kpi-subtext">Jan 2026 Onwards</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-expense">
+          <div class="kpi-icon"><i class="fa-solid fa-arrow-trend-down"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Total Cumulative Expenses</span>
+            <h2 id="kpi-total-expenses">₹0</h2>
+            <span class="kpi-subtext">Jan 2026 Onwards</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-savings clickable-kpi" onclick="document.querySelector('.tab-btn[data-target=\'tab-savings\']').click()" title="Click to view itemized Savings Tracker">
+          <div class="kpi-icon"><i class="fa-solid fa-piggy-bank"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Net Savings & Investments <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 11px; margin-left: 4px;"></i></span>
+            <h2 id="kpi-total-savings">₹0</h2>
+            <span class="kpi-subtext">Jan 2026 Onwards (Click for Details)</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-rate">
+          <div class="kpi-icon"><i class="fa-solid fa-percent"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Average Savings Rate</span>
+            <h2 id="kpi-savings-rate">0%</h2>
+            <span class="kpi-subtext">Overall efficiency score</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Section -->
+      <div class="charts-grid">
+        <div class="chart-card chart-large">
+          <div class="chart-header">
+            <h3><i class="fa-solid fa-chart-line"></i> Income vs. Expense vs. Savings Trend</h3>
+            <span class="chart-badge">Chronological</span>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="trendChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3><i class="fa-solid fa-chart-pie"></i> Expense Category Distribution</h3>
+            <span class="chart-badge">All-Time</span>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="categoryChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <h3><i class="fa-solid fa-users"></i> Earner Contribution Split</h3>
+            <span class="chart-badge">Abhishek vs. Shrasti</span>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="earnerChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 2: Monthly Details View -->
+    <section id="tab-monthly" class="tab-content">
+      <!-- Top Month Selection Bar -->
+      <div class="monthly-header-bar" style="margin-bottom: 24px;">
+        <div class="month-selector-group">
+          <label for="month-select" style="font-size: 15px; font-weight: 600;"><i class="fa-solid fa-calendar-days" style="color: var(--primary-accent);"></i> Active Month:</label>
+          <select id="month-select" class="form-select" style="font-size: 15px; font-weight: 700; padding: 8px 16px; min-width: 200px;"></select>
+          <button type="button" id="edit-month-btn" class="btn btn-secondary btn-sm" style="margin-left: 10px; border-color: var(--primary-accent); color: var(--primary-accent);">
+            <i class="fa-solid fa-pen-to-square"></i> Open in Full Form
+          </button>
+        </div>
+        <div class="search-filter-group">
+          <div class="search-input-wrapper">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="expense-search" placeholder="Search across all sections..." class="form-input">
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 1: Top Financial Overview -->
+      <div class="section-card sec-1-card">
+        <div class="sec-header">
+          <h3><span class="sec-badge">1</span> Combined Monthly Financial Overview</h3>
+          <span class="sec-subtitle">Consolidated view of salaries, total borne expenses, and net savings</span>
+        </div>
+        <div class="monthly-summary-banner" style="margin-bottom: 0;">
+          <div class="banner-stat">
+            <span>Total Combined Income</span>
+            <strong id="sec1-total-income" class="text-emerald">₹0</strong>
+            <small style="font-size: 11px; color: var(--text-muted); margin-top: 4px; display: block;">Abhishek + Shrasti Salary (Sec 2)</small>
+          </div>
+          <div class="banner-stat">
+            <span>Total Borne Expenses</span>
+            <strong id="sec1-total-expenses" class="text-rose">₹0</strong>
+            <small style="font-size: 11px; color: var(--text-muted); margin-top: 4px; display: block;">Sum of both members (Sec 3)</small>
+          </div>
+          <div class="banner-stat">
+            <span>Net Monthly Savings</span>
+            <strong id="sec1-total-savings" class="text-indigo">₹0</strong>
+            <small style="font-size: 11px; color: var(--text-muted); margin-top: 4px; display: block;">Total Income - Total Expenses</small>
+          </div>
+          <div class="banner-stat">
+            <span>Savings Efficiency Rate</span>
+            <strong id="sec1-savings-rate" class="text-amber">0%</strong>
+            <small style="font-size: 11px; color: var(--text-muted); margin-top: 4px; display: block;">Percentage saved</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: Shared Expenses & Salary Inputs -->
+      <div class="section-card sec-2-card">
+        <div class="sec-header">
+          <h3><span class="sec-badge">2</span> Shared Expenses & Salary Input</h3>
+          <span class="sec-subtitle">Enter salaries and add household items shared between both members. Toggle switches to assign expense shares to Section 3.</span>
+        </div>
+        
+        <!-- Salary Inputs Row -->
+        <div class="salary-inputs-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; background: rgba(255,255,255,0.02); padding: 16px; border-radius: 12px; border: 1px solid var(--border-color); margin-bottom: 20px;">
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <label for="sec2-abhi-salary" style="font-weight: 600; color: var(--text-color); display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-user-tie" style="color: var(--cyan);"></i> Abhishek Salary / Income (₹):</label>
+            <input type="number" id="sec2-abhi-salary" class="form-input" style="width: 160px; font-weight: 700; color: var(--emerald); text-align: right;" value="0" min="0" step="any">
+          </div>
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <label for="sec2-shri-salary" style="font-weight: 600; color: var(--text-color); display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-user" style="color: var(--purple);"></i> Shrasti Salary / Income (₹):</label>
+            <input type="number" id="sec2-shri-salary" class="form-input" style="width: 160px; font-weight: 700; color: var(--emerald); text-align: right;" value="0" min="0" step="any">
+          </div>
+        </div>
+
+        <!-- Shared Expenses Table -->
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width: 35%;">Shared Expense Description</th>
+                <th class="text-right" style="width: 20%;">Total Amount (₹)</th>
+                <th class="text-center" style="width: 35%;">Assign To Borne List (Section 3)</th>
+                <th class="text-center" style="width: 10%;">Action</th>
+              </tr>
+            </thead>
+            <tbody id="sec2-shared-body">
+              <!-- Populated dynamically -->
+            </tbody>
+            <tfoot>
+              <tr>
+                <th>Total Shared Household Expenses</th>
+                <th class="text-right" id="sec2-shared-total" style="font-size: 16px; color: var(--text-main);">₹0</th>
+                <th colspan="2"><span style="font-size: 12px; color: var(--text-muted); font-weight: normal;">* Note: 50% of this total is automatically assigned as 'Monthly Expanse' in Section 4 & 3.</span></th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <!-- Quick Add Shared Expense -->
+        <form id="sec2-add-form" style="display: grid; grid-template-columns: 2fr 1fr auto; gap: 12px; margin-top: 16px; background: rgba(0,0,0,0.2); padding: 12px; border-radius: 8px; border: 1px dashed var(--border-color); align-items: center;">
+          <input type="text" id="sec2-add-item" class="form-input" placeholder="Add shared expense (e.g., House Rent, Wifi, Maid, Ration)..." required>
+          <input type="number" id="sec2-add-amt" class="form-input" placeholder="Amount (₹)" min="0" step="any" required>
+          <button type="submit" class="btn btn-primary btn-sm"><i class="fa-solid fa-plus"></i> Add Shared Item</button>
+        </form>
+      </div>
+
+      <!-- SECTION 3: Borne Expenses List (Who Bears Which Expense) -->
+      <div class="section-card sec-3-card">
+        <div class="sec-header">
+          <h3><span class="sec-badge">3</span> Expense Allocation List (Who Bears Which Expense)</h3>
+          <span class="sec-subtitle">Automatically populated from Section 2 toggles and Section 4 individual items. Shows exact liability per member.</span>
+        </div>
+        <div class="split-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+          <!-- Abhishek Borne Column -->
+          <div class="borne-col" style="background: rgba(0, 210, 255, 0.03); border: 1px solid rgba(0, 210, 255, 0.2); border-radius: 12px; padding: 16px;">
+            <h4 style="margin-top: 0; margin-bottom: 12px; color: var(--cyan); display: flex; align-items: center; justify-content: space-between;">
+              <span><i class="fa-solid fa-user-tie"></i> Abhishek's Borne List</span>
+              <span class="badge" style="background: rgba(0,210,255,0.1); color: var(--cyan); border-color: var(--cyan);">Section 3 (Avi)</span>
+            </h4>
+            <div class="table-container" style="max-height: 350px; overflow-y: auto;">
+              <table class="data-table" style="margin: 0;">
+                <thead>
+                  <tr>
+                    <th>Item Name</th>
+                    <th>Source</th>
+                    <th class="text-right">Amount (₹)</th>
+                  </tr>
+                </thead>
+                <tbody id="sec3-abhi-body">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 12px; border-top: 2px solid rgba(0,210,255,0.3); font-weight: 700; font-size: 16px;">
+              <span>Abhishek Total Expense:</span>
+              <span id="sec3-abhi-total" class="text-cyan">₹0</span>
+            </div>
+          </div>
+
+          <!-- Shrasti Borne Column -->
+          <div class="borne-col" style="background: rgba(187, 134, 252, 0.03); border: 1px solid rgba(187, 134, 252, 0.2); border-radius: 12px; padding: 16px;">
+            <h4 style="margin-top: 0; margin-bottom: 12px; color: var(--purple); display: flex; align-items: center; justify-content: space-between;">
+              <span><i class="fa-solid fa-user"></i> Shrasti's Borne List</span>
+              <span class="badge" style="background: rgba(187,134,252,0.1); color: var(--purple); border-color: var(--purple);">Section 3 (Shrasti)</span>
+            </h4>
+            <div class="table-container" style="max-height: 350px; overflow-y: auto;">
+              <table class="data-table" style="margin: 0;">
+                <thead>
+                  <tr>
+                    <th>Item Name</th>
+                    <th>Source</th>
+                    <th class="text-right">Amount (₹)</th>
+                  </tr>
+                </thead>
+                <tbody id="sec3-shri-body">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 12px; border-top: 2px solid rgba(187,134,252,0.3); font-weight: 700; font-size: 16px;">
+              <span>Shrasti Total Expense:</span>
+              <span id="sec3-shri-total" class="text-purple">₹0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 4: Individual Expenses of Each Member -->
+      <div class="section-card sec-4-card">
+        <div class="sec-header">
+          <h3><span class="sec-badge">4</span> Individual Personal Expenses</h3>
+          <span class="sec-subtitle">Add personal expenses for each member. Each side automatically includes 'Monthly Expanse' equal to exactly 50% of Section 2 shared total.</span>
+        </div>
+        <div class="split-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+          <!-- Abhishek Personal Column -->
+          <div class="indiv-col" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); border-radius: 12px; padding: 16px;">
+            <h4 style="margin-top: 0; margin-bottom: 12px; color: var(--cyan);"><i class="fa-solid fa-user-tie"></i> Abhishek Personal Expenses</h4>
+            <div class="table-container" style="max-height: 280px; overflow-y: auto;">
+              <table class="data-table" style="margin: 0;">
+                <thead>
+                  <tr>
+                    <th>Expense Description</th>
+                    <th class="text-right">Amount (₹)</th>
+                    <th class="text-center" style="width: 60px;">Del</th>
+                  </tr>
+                </thead>
+                <tbody id="sec4-abhi-body">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px; padding: 10px; background: rgba(0,210,255,0.05); border-radius: 8px; font-weight: 700;">
+              <span>Abhishek Individual Total:</span>
+              <span id="sec4-abhi-total" class="text-cyan">₹0</span>
+            </div>
+            <form id="sec4-abhi-form" style="display: grid; grid-template-columns: 1.8fr 1fr auto; gap: 8px; margin-top: 12px;">
+              <input type="text" id="sec4-abhi-item" class="form-input" placeholder="Add Avi item..." required style="padding: 6px 10px; font-size: 13px;">
+              <input type="number" id="sec4-abhi-amt" class="form-input" placeholder="₹ Amt" min="0" step="any" required style="padding: 6px 10px; font-size: 13px;">
+              <button type="submit" class="btn btn-secondary btn-sm"><i class="fa-solid fa-plus"></i></button>
+            </form>
+          </div>
+
+          <!-- Shrasti Personal Column -->
+          <div class="indiv-col" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); border-radius: 12px; padding: 16px;">
+            <h4 style="margin-top: 0; margin-bottom: 12px; color: var(--purple);"><i class="fa-solid fa-user"></i> Shrasti Personal Expenses</h4>
+            <div class="table-container" style="max-height: 280px; overflow-y: auto;">
+              <table class="data-table" style="margin: 0;">
+                <thead>
+                  <tr>
+                    <th>Expense Description</th>
+                    <th class="text-right">Amount (₹)</th>
+                    <th class="text-center" style="width: 60px;">Del</th>
+                  </tr>
+                </thead>
+                <tbody id="sec4-shri-body">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px; padding: 10px; background: rgba(187,134,252,0.05); border-radius: 8px; font-weight: 700;">
+              <span>Shrasti Individual Total:</span>
+              <span id="sec4-shri-total" class="text-purple">₹0</span>
+            </div>
+            <form id="sec4-shri-form" style="display: grid; grid-template-columns: 1.8fr 1fr auto; gap: 8px; margin-top: 12px;">
+              <input type="text" id="sec4-shri-item" class="form-input" placeholder="Add Shrasti item..." required style="padding: 6px 10px; font-size: 13px;">
+              <input type="number" id="sec4-shri-amt" class="form-input" placeholder="₹ Amt" min="0" step="any" required style="padding: 6px 10px; font-size: 13px;">
+              <button type="submit" class="btn btn-secondary btn-sm"><i class="fa-solid fa-plus"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 5: Monthly Savings & Deductions Tracker -->
+      <div class="section-card sec-5-card">
+        <div class="sec-header">
+          <h3><span class="sec-badge">5</span> Monthly Savings & Deductions Tracker</h3>
+          <span class="sec-subtitle">Starts with Total Remaining from Section 1. Toggle switches to assign savings to a member's account requirement in Section 6 & 7.</span>
+        </div>
+        
+        <!-- Top Remaining Stat Bar -->
+        <div style="background: rgba(99, 102, 241, 0.1); border: 1px solid var(--primary-accent); padding: 14px 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+          <div>
+            <span style="font-size: 13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">Total Available For Saving (From Section 1)</span>
+            <div style="font-size: 14px; color: var(--text-color);">Equals Total Income (Sec 2) minus Total Borne Expenses (Sec 3)</div>
+          </div>
+          <strong id="sec5-total-remaining" style="font-size: 24px; font-family: 'Outfit', sans-serif; color: var(--indigo); font-weight: 800;">₹0</strong>
+        </div>
+
+        <!-- Savings Items Table -->
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width: 35%;">Saving / Investment Instrument Name</th>
+                <th class="text-right" style="width: 20%;">Amount (₹)</th>
+                <th class="text-center" style="width: 35%;">Assign To Account Requirement (Sec 6 & 7)</th>
+                <th class="text-center" style="width: 10%;">Action</th>
+              </tr>
+            </thead>
+            <tbody id="sec5-savings-body">
+              <!-- Populated dynamically -->
+            </tbody>
+            <tfoot>
+              <tr>
+                <th>Total Savings Assigned This Month</th>
+                <th class="text-right" id="sec5-savings-total" style="font-size: 16px; color: var(--indigo);">₹0</th>
+                <th colspan="2"></th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <!-- Quick Add Saving Form -->
+        <form id="sec5-add-form" style="display: grid; grid-template-columns: 2fr 1fr auto; gap: 12px; margin-top: 16px; background: rgba(0,0,0,0.2); padding: 12px; border-radius: 8px; border: 1px dashed var(--border-color); align-items: center;">
+          <input type="text" id="sec5-add-item" class="form-input" placeholder="Add saving instrument (e.g., SIP, Mutual Fund, PPF, Gold, Emergency FD)..." required>
+          <input type="number" id="sec5-add-amt" class="form-input" placeholder="Amount (₹)" min="0" step="any" required>
+          <button type="submit" class="btn btn-primary btn-sm" style="background: var(--indigo);"><i class="fa-solid fa-piggy-bank"></i> Add Saving Item</button>
+        </form>
+
+        <!-- Bottom Remaining Unallocated Banner -->
+        <div style="margin-top: 20px; background: rgba(16, 185, 129, 0.08); border: 2px dashed var(--emerald); padding: 16px 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center;">
+          <div>
+            <span style="font-size: 14px; color: var(--emerald); font-weight: 700;"><i class="fa-solid fa-vault"></i> Net Remaining Unallocated Amount:</span>
+            <div style="font-size: 13px; color: var(--text-muted);">Total Remaining minus all saving items added above</div>
+          </div>
+          <strong id="sec5-net-remaining" style="font-size: 26px; font-family: 'Outfit', sans-serif; color: var(--emerald); font-weight: 800;">₹0</strong>
+        </div>
+      </div>
+
+      <!-- SECTION 6 & 7: Actual Amount Required in Account (Abhishek & Shrasti) -->
+      <div class="section-card sec-67-card">
+        <div class="sec-header">
+          <h3><span class="sec-badge">6</span> & <span class="sec-badge">7</span> Actual Bank Account Balance Required</h3>
+          <span class="sec-subtitle">Calculates how much actual cash is required in each member's bank account: Total Borne Expense (Sec 3) + Assigned Savings (Sec 5).</span>
+        </div>
+        <div class="split-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+          <!-- Section 6: Abhishek Acct Req -->
+          <div class="acct-req-card" style="background: rgba(0, 210, 255, 0.05); border: 2px solid var(--cyan); border-radius: 16px; padding: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid rgba(0,210,255,0.2);">
+              <h4 style="margin: 0; color: var(--cyan); font-size: 18px;"><span class="sec-badge" style="background: var(--cyan); width: 24px; height: 24px; font-size: 13px;">6</span> Abhishek Acct Requirement</h4>
+              <i class="fa-solid fa-building-columns" style="font-size: 24px; color: var(--cyan); opacity: 0.7;"></i>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 15px;">
+              <span>Total Borne Expense (from Sec 3):</span>
+              <strong id="sec6-base-exp" style="color: var(--text-color);">₹0</strong>
+            </div>
+            
+            <div style="margin-bottom: 12px;">
+              <span style="font-size: 13px; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 6px;">Assigned Savings Components (from Sec 5):</span>
+              <div id="sec6-savings-list" style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; max-height: 120px; overflow-y: auto; font-size: 13px;">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 16px; border-top: 2px solid var(--cyan);">
+              <span style="font-size: 16px; font-weight: 700; color: var(--cyan);">Total Amount Required in Avi Acct:</span>
+              <strong id="sec6-total-req" style="font-size: 26px; font-family: 'Outfit', sans-serif; color: var(--cyan); font-weight: 800;">₹0</strong>
+            </div>
+          </div>
+
+          <!-- Section 7: Shrasti Acct Req -->
+          <div class="acct-req-card" style="background: rgba(187, 134, 252, 0.05); border: 2px solid var(--purple); border-radius: 16px; padding: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid rgba(187,134,252,0.2);">
+              <h4 style="margin: 0; color: var(--purple); font-size: 18px;"><span class="sec-badge" style="background: var(--purple); width: 24px; height: 24px; font-size: 13px;">7</span> Shrasti Acct Requirement</h4>
+              <i class="fa-solid fa-building-columns" style="font-size: 24px; color: var(--purple); opacity: 0.7;"></i>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 15px;">
+              <span>Total Borne Expense (from Sec 3):</span>
+              <strong id="sec7-base-exp" style="color: var(--text-color);">₹0</strong>
+            </div>
+            
+            <div style="margin-bottom: 12px;">
+              <span style="font-size: 13px; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 6px;">Assigned Savings Components (from Sec 5):</span>
+              <div id="sec7-savings-list" style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; max-height: 120px; overflow-y: auto; font-size: 13px;">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 16px; border-top: 2px solid var(--purple);">
+              <span style="font-size: 16px; font-weight: 700; color: var(--purple);">Total Amount Required in Shrasti Acct:</span>
+              <strong id="sec7-total-req" style="font-size: 26px; font-family: 'Outfit', sans-serif; color: var(--purple); font-weight: 800;">₹0</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 8: Settlement & Surplus/Deficit Comparison -->
+      <div class="section-card sec-8-card" style="margin-bottom: 40px;">
+        <div class="sec-header">
+          <h3><span class="sec-badge">8</span> Settlement Analysis (Who Needs More Money / Surplus vs. Deficit)</h3>
+          <span class="sec-subtitle">Compares Salary (Sec 2) against Total Required Amount in Account (Sec 6 & 7) to determine exact fund transfers needed.</span>
+        </div>
+        
+        <div class="split-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px;">
+          <!-- Abhishek Comparison -->
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); border-radius: 12px; padding: 16px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+              <strong style="font-size: 16px; color: var(--cyan);">Abhishek Balance Status</strong>
+              <span id="sec8-abhi-badge" class="badge">Checking...</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 8px;">
+              <span>Salary / Income Contributed (Sec 2):</span>
+              <strong id="sec8-abhi-salary" class="text-emerald">₹0</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 12px;">
+              <span>Required in Bank Account (Sec 6):</span>
+              <strong id="sec8-abhi-req" class="text-cyan">₹0</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 700; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.1);">
+              <span>Surplus / Deficit Amount:</span>
+              <strong id="sec8-abhi-diff">₹0</strong>
+            </div>
+          </div>
+
+          <!-- Shrasti Comparison -->
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); border-radius: 12px; padding: 16px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+              <strong style="font-size: 16px; color: var(--purple);">Shrasti Balance Status</strong>
+              <span id="sec8-shri-badge" class="badge">Checking...</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 8px;">
+              <span>Salary / Income Contributed (Sec 2):</span>
+              <strong id="sec8-shri-salary" class="text-emerald">₹0</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 12px;">
+              <span>Required in Bank Account (Sec 7):</span>
+              <strong id="sec8-shri-req" class="text-purple">₹0</strong>
+            </div>
+            <div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 700; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.1);">
+              <span>Surplus / Deficit Amount:</span>
+              <strong id="sec8-shri-diff">₹0</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Actionable Guidance Box -->
+        <div id="sec8-transfer-guidance" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(0, 210, 255, 0.15)); border: 2px solid var(--emerald); border-radius: 16px; padding: 24px; text-align: center; box-shadow: 0 8px 25px rgba(0,0,0,0.3);">
+          <div style="font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: var(--emerald); font-weight: 700; margin-bottom: 8px;"><i class="fa-solid fa-handshake-angle"></i> Final Settlement & Transfer Instruction</div>
+          <h2 id="sec8-transfer-text" style="margin: 0; font-size: 22px; color: var(--text-main); font-weight: 800;">All accounts are perfectly balanced!</h2>
+          <p id="sec8-transfer-subtext" style="margin: 8px 0 0 0; font-size: 14px; color: var(--text-muted);">No funds transfer required between members this month.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Dedicated Savings Tracker (Jan 2026 Onwards) -->
+    <section id="tab-savings" class="tab-content">
+      <div class="form-card" style="margin-bottom: 24px;">
+        <div class="form-header" style="margin-bottom: 16px; display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px;">
+          <div>
+            <h2 style="margin-bottom: 4px;"><i class="fa-solid fa-piggy-bank" style="color: var(--primary-accent);"></i> Wealth & Savings Tracker (Jan 2026 Onwards)</h2>
+            <p style="margin: 0;">Consolidated breakdown of all investment and savings elements recorded from January 2026 forward. Adding or modifying savings items in any month automatically updates this portfolio.</p>
+          </div>
+          <a href="/api/export" class="btn btn-primary btn-sm" download style="align-self: center;">
+            <i class="fa-solid fa-file-excel"></i> Export Report (.xlsx)
+          </a>
+        </div>
+
+        <!-- Quick Add / Record Savings Item Form -->
+        <div class="quick-savings-box" style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-color); border-radius: 12px; padding: 16px; margin-top: 16px;">
+          <h4 style="margin-top: 0; margin-bottom: 12px; font-size: 15px; color: var(--primary-accent); display: flex; align-items: center; gap: 8px;">
+            <i class="fa-solid fa-circle-plus"></i> Quick Add / Record New Saving & Investment Element
+          </h4>
+          <form id="quick-savings-form" style="display: grid; grid-template-columns: 1.2fr 1.2fr 1.5fr 1fr auto; gap: 12px; align-items: flex-end;">
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="qs-month" style="font-size: 12px;">Target Month *</label>
+              <select id="qs-month" class="form-select" required style="padding: 8px 12px; font-size: 14px;">
+                <!-- Populated dynamically -->
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="qs-category" style="font-size: 12px;">Saving Type *</label>
+              <select id="qs-category" class="form-select" required style="padding: 8px 12px; font-size: 14px;">
+                <option value="Savings & Investments">Savings & Investments</option>
+                <option value="Mutual Funds">Mutual Funds</option>
+                <option value="SIP Investment">SIP Investment</option>
+                <option value="PPF & PF">PPF & PF</option>
+                <option value="Gold & Jewelry">Gold & Jewelry</option>
+                <option value="Fixed Deposit (FD)">Fixed Deposit (FD)</option>
+                <option value="Emergency Fund">Emergency Fund</option>
+                <option value="Stock Market">Stock Market</option>
+                <option value="CUSTOM_SAVING" style="font-weight: 700; color: var(--primary-accent);">+ Add Custom Saving Type...</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="qs-item" style="font-size: 12px;">Element / Instrument Name *</label>
+              <input type="text" id="qs-item" class="form-input" placeholder="e.g., Parag Parikh Flexi Cap" required style="padding: 8px 12px; font-size: 14px;">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="qs-amount" style="font-size: 12px;">Amount (₹) *</label>
+              <input type="number" id="qs-amount" class="form-input" placeholder="₹ Amount" min="0" step="any" required style="padding: 8px 12px; font-size: 14px;">
+            </div>
+            <button type="submit" class="btn btn-primary" style="padding: 9px 16px; font-size: 14px; white-space: nowrap;">
+              <i class="fa-solid fa-plus"></i> Save Item
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Savings KPI Summary -->
+      <div class="kpi-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 24px;">
+        <div class="kpi-card kpi-savings">
+          <div class="kpi-icon"><i class="fa-solid fa-vault"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Total 2026+ Cumulative Savings</span>
+            <h2 id="sav-total-amount">₹0</h2>
+            <span class="kpi-subtext">Sum of all investment items</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-income">
+          <div class="kpi-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Average Monthly Contribution</span>
+            <h2 id="sav-avg-amount">₹0</h2>
+            <span class="kpi-subtext">Across active 2026+ months</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-rate">
+          <div class="kpi-icon"><i class="fa-solid fa-trophy"></i></div>
+          <div class="kpi-details">
+            <span class="kpi-label">Top Savings Instrument</span>
+            <h2 id="sav-top-item" style="font-size: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">-</h2>
+            <span class="kpi-subtext">Largest share of portfolio</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cumulative Instrument Breakdown -->
+      <div class="chart-card" style="margin-bottom: 24px;">
+        <div class="chart-header">
+          <h3><i class="fa-solid fa-layer-group"></i> Cumulative Portfolio Breakdown by Instrument</h3>
+          <span class="chart-badge">2026+ Aggregation</span>
+        </div>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Savings / Investment Element</th>
+                <th>Progress & Portfolio Share</th>
+                <th class="text-right">Total Accumulated (₹)</th>
+                <th class="text-right">Share (%)</th>
+              </tr>
+            </thead>
+            <tbody id="sav-breakdown-body">
+              <!-- Populated dynamically -->
+            </tbody>
+            <tfoot>
+              <tr>
+                <th colspan="2">Total Wealth Stored (2026+)</th>
+                <th class="text-right" id="sav-breakdown-total">₹0</th>
+                <th class="text-right">100%</th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+
+      <!-- Month-by-Month Savings Log Table -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <h3><i class="fa-solid fa-clock-rotate-left"></i> Month-by-Month Savings Contributions Log</h3>
+          <span class="chart-badge">Chronological Log</span>
+        </div>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th>Savings Category / Instrument</th>
+                <th>Item Description</th>
+                <th class="text-right">Amount (₹)</th>
+                <th class="text-center" style="width: 100px;">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="sav-log-body">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 4: Add / Edit Month Data Form -->
+    <section id="tab-add" class="tab-content">
+      <div class="form-card">
+        <div class="form-header">
+          <h2><i class="fa-solid fa-circle-plus"></i> Add or Update Monthly Budget & Expenses</h2>
+          <p>Record data for upcoming months (e.g. July 2026). Saving updates the local dashboard immediately and can be exported back to Excel.</p>
+        </div>
+
+        <form id="add-month-form">
+          <!-- Basic Info & Incomes -->
+          <div class="form-section">
+            <h3>1. Month & Income Details</h3>
+            <div class="form-grid-3">
+              <div class="form-group">
+                <label for="form-month-name">Month Name (e.g., July 2026) *</label>
+                <input type="text" id="form-month-name" placeholder="July 2026" required class="form-input">
+              </div>
+              <div class="form-group">
+                <label for="form-abhi-income">Abhishek Salary / Income (₹)</label>
+                <input type="number" id="form-abhi-income" value="75000" min="0" step="any" class="form-input">
+              </div>
+              <div class="form-group">
+                <label for="form-shri-income">Shrasti Salary / Income (₹)</label>
+                <input type="number" id="form-shri-income" value="55000" min="0" step="any" class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <!-- Account Settlement Requirements -->
+          <div class="form-section">
+            <h3>2. Account Balance Requirements</h3>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="form-abhi-req">Amount Required in Abhishek Account (₹)</label>
+                <input type="number" id="form-abhi-req" value="0" min="0" step="any" class="form-input">
+              </div>
+              <div class="form-group">
+                <label for="form-shri-req">Amount Required in Shrasti Account (₹)</label>
+                <input type="number" id="form-shri-req" value="0" min="0" step="any" class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <!-- Itemized Expenses -->
+          <div class="form-section">
+            <div class="section-header-row">
+              <h3>3. Itemized Expenses & Outflows</h3>
+              <button type="button" id="add-row-btn" class="btn btn-secondary btn-sm">
+                <i class="fa-solid fa-plus"></i> Add Expense Item
+              </button>
+            </div>
+            <p class="section-help">We have pre-filled standard recurring items below. Adjust amounts or add custom items.</p>
+
+            <div class="expense-rows-container" id="form-expense-rows">
+              <!-- Dynamically generated inputs -->
+            </div>
+          </div>
+
+          <!-- Form Submit Actions -->
+          <div class="form-actions">
+            <button type="button" id="cancel-edit-btn" class="btn btn-outline" style="display: none; border-color: var(--status-expense); color: var(--status-expense);">Cancel Edit</button>
+            <button type="reset" id="reset-form-btn" class="btn btn-outline">Reset Form</button>
+            <button type="submit" id="submit-form-btn" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-check"></i> Save Month Data to Dashboard
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>&copy; 2026 FinSphere Dashboard. Personalized for Abhishek & Shrasti.</p>
+      <div class="status-indicator">
+        <span class="pulse-dot"></span> Local Server Connected & Active
+      </div>
+    </footer>
+  </div>
+
+  <!-- Client App JS -->
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -16,6 +16,22 @@ app.use(cors());
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
+// Explicit root route to serve index.html or guide if missing
+app.get('/', (req, res) => {
+  const indexPath = path.join(__dirname, 'public', 'index.html');
+  if (fs.existsSync(indexPath)) {
+    res.sendFile(indexPath);
+  } else {
+    res.status(404).send(`
+      <div style="font-family: Arial, sans-serif; padding: 40px; text-align: center;">
+        <h2 style="color: #e74c3c;">Frontend Files Missing on Server</h2>
+        <p>The backend API is running cleanly, but the <b>public/index.html</b> file could not be found inside the container.</p>
+        <p>Please make sure you uploaded the entire <b>public</b> folder (containing <i>index.html</i>, <i>app.js</i>, and <i>styles.css</i>) into your GitHub repository right alongside <b>server.js</b>.</p>
+      </div>
+    `);
+  }
+});
+
 const dataFile = path.join(__dirname, 'data', 'expenses.json');
 
 // Helper to read current data
