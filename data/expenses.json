@@ -1,0 +1,5482 @@
+[
+  {
+    "id": "april-2024",
+    "month": "April 2024",
+    "sheetName": "April",
+    "summary": {
+      "totalIncome": 58000,
+      "totalExpenses": 140167,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 15000,
+      "Shrasti": 43000
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Shrasti",
+        "amount": 43000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhi",
+        "amount": 34000,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 6667,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rent",
+        "amount": 4500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Maid",
+        "amount": 1000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Shristi SIP",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Electricity/Wifi",
+        "amount": 500,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Weekends",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetics",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Parlour",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto/cab",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Rashion",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Vegetables",
+        "amount": 1500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Fruits",
+        "amount": 1500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Mis Abhi",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "Mis Shr",
+        "amount": 2000,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "may-2024",
+    "month": "May 2024",
+    "sheetName": "May",
+    "summary": {
+      "totalIncome": 37017,
+      "totalExpenses": 349970,
+      "totalSavings": 45000,
+      "savingsRate": 122
+    },
+    "income": {
+      "Abhishek": 15000,
+      "Shrasti": 22017
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Shrasti",
+        "amount": 48000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhi",
+        "amount": 65000,
+        "category": "Other"
+      },
+      {
+        "item": "One Card",
+        "amount": 30000,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 6667,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rent",
+        "amount": 6000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shristi",
+        "amount": 22017,
+        "category": "Other"
+      },
+      {
+        "item": "PNB",
+        "amount": 16000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Shristi SIP",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 17500,
+        "category": "Other"
+      },
+      {
+        "item": "Electricity/Wifi",
+        "amount": 1750,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Gold",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 10000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetics",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Stock",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Loan",
+        "amount": 13453,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Parlour",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Toilaries",
+        "amount": 1000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto/cab",
+        "amount": 2600,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Mummy",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekends",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Rashion",
+        "amount": 4000,
+        "category": "Other"
+      },
+      {
+        "item": "Vegetables",
+        "amount": 1500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "AC EMI",
+        "amount": 4400,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Fruits",
+        "amount": 1500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "one card",
+        "amount": 5030,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Axis Cred",
+        "amount": 9053,
+        "category": "Loans & EMIs"
+      }
+    ]
+  },
+  {
+    "id": "june-2024",
+    "month": "June 2024",
+    "sheetName": "June",
+    "summary": {
+      "totalIncome": 29220,
+      "totalExpenses": 378662,
+      "totalSavings": 49963,
+      "savingsRate": 171
+    },
+    "income": {
+      "Abhishek": 15000,
+      "Shrasti": 14220
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Shrasti",
+        "amount": 49784,
+        "category": "Other"
+      },
+      {
+        "item": "Abhi",
+        "amount": 52889,
+        "category": "Other"
+      },
+      {
+        "item": "One Card",
+        "amount": 4000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shristi",
+        "amount": 14220,
+        "category": "Other"
+      },
+      {
+        "item": "PNB",
+        "amount": 19000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1220,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Shristi SIP",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 11656,
+        "category": "Other"
+      },
+      {
+        "item": "dubey",
+        "amount": 9000,
+        "category": "Other"
+      },
+      {
+        "item": "Cosmetics",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Health insurance",
+        "amount": 15000,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 20833,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 8333,
+        "category": "Other"
+      },
+      {
+        "item": "Parlour",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Investment",
+        "amount": 9963,
+        "category": "Other"
+      },
+      {
+        "item": "Loan",
+        "amount": 6000,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "m and R",
+        "amount": 16666,
+        "category": "Other"
+      },
+      {
+        "item": "Auto/cab",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Electricity/Wifi",
+        "amount": 1156,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Mummy",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "deposit from malay",
+        "amount": 11333,
+        "category": "Other"
+      },
+      {
+        "item": "to give malay",
+        "amount": 5333,
+        "category": "Other"
+      },
+      {
+        "item": "Remaining with Abhishek",
+        "amount": 19667,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Weekends",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Maid",
+        "amount": 610,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rashion",
+        "amount": 3500,
+        "category": "Other"
+      },
+      {
+        "item": "AC Shift",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Vege / fruit",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "rashon",
+        "amount": 1500,
+        "category": "Other"
+      },
+      {
+        "item": "AC EMI",
+        "amount": 4400,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Axis Cred",
+        "amount": 1600,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Petrol",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Abhishek SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shrasti SIP",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "veggies / fruits",
+        "amount": 1000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "wifi",
+        "amount": 166,
+        "category": "Utilities & Bills"
+      }
+    ]
+  },
+  {
+    "id": "july-2024",
+    "month": "July 2024",
+    "sheetName": "July",
+    "summary": {
+      "totalIncome": 31220,
+      "totalExpenses": 413284,
+      "totalSavings": 52430,
+      "savingsRate": 168
+    },
+    "income": {
+      "Abhishek": 15000,
+      "Shrasti": 16220
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Shrasti",
+        "amount": 49000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhi",
+        "amount": 61000,
+        "category": "Other"
+      },
+      {
+        "item": "One Card",
+        "amount": 30000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shristi",
+        "amount": 16220,
+        "category": "Other"
+      },
+      {
+        "item": "PNB",
+        "amount": 12000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1220,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Shristi FD",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 14670,
+        "category": "Other"
+      },
+      {
+        "item": "Cosmetics",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Health insurance",
+        "amount": 13000,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 17833,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Parlour",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Investment",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "Loan",
+        "amount": 8847,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Maid",
+        "amount": 670,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Auto/cab",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Electricity/Wifi",
+        "amount": 2800,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Oncard",
+        "amount": 4430,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mummy",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Mobile",
+        "amount": 822,
+        "category": "Other"
+      },
+      {
+        "item": "Electricity",
+        "amount": 1000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "wifi",
+        "amount": 548,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Moive",
+        "amount": 500,
+        "category": "Other"
+      },
+      {
+        "item": "Rajesh",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "Weekends",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Maid",
+        "amount": 610,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rashion",
+        "amount": 3500,
+        "category": "Other"
+      },
+      {
+        "item": "Vege / fruit",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "rashon",
+        "amount": 1500,
+        "category": "Other"
+      },
+      {
+        "item": "AC EMI",
+        "amount": 4400,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Axis Cred",
+        "amount": 4447,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "electricity",
+        "amount": 1400,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Abhishek SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shrasti FD",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "veggies / fruits",
+        "amount": 1000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "wifi",
+        "amount": 274,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "electricity malay",
+        "amount": 1000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "oncard",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "12000 Done",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Kotak",
+        "amount": 5050,
+        "category": "Other"
+      },
+      {
+        "item": "Axix",
+        "amount": 15330,
+        "category": "Other"
+      },
+      {
+        "item": "To pay",
+        "amount": 16000,
+        "category": "Other"
+      },
+      {
+        "item": "PersonL",
+        "amount": 4380,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "august-2024",
+    "month": "August 2024",
+    "sheetName": "August",
+    "summary": {
+      "totalIncome": 27220,
+      "totalExpenses": 325835,
+      "totalSavings": 45000,
+      "savingsRate": 165
+    },
+    "income": {
+      "Abhishek": 15000,
+      "Shrasti": 12220
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Shrasti",
+        "amount": 47586,
+        "category": "Other"
+      },
+      {
+        "item": "Abhi",
+        "amount": 52000,
+        "category": "Other"
+      },
+      {
+        "item": "One Card",
+        "amount": 30000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shristi",
+        "amount": 12220,
+        "category": "Other"
+      },
+      {
+        "item": "PNB",
+        "amount": 15000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1220,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 10500,
+        "category": "Other"
+      },
+      {
+        "item": "Cosmetics",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 14876,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto/cab",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Loan",
+        "amount": 11993,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Maid",
+        "amount": 670,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mummy",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Oncard",
+        "amount": 30000,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Kitchen repairing",
+        "amount": 400,
+        "category": "Other"
+      },
+      {
+        "item": "Gas",
+        "amount": 696,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Weekends",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Maid",
+        "amount": 610,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rashion",
+        "amount": 2500,
+        "category": "Other"
+      },
+      {
+        "item": "Vege / fruit",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "rashon",
+        "amount": 1000,
+        "category": "Other"
+      },
+      {
+        "item": "AC EMI",
+        "amount": 4400,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Axis Cred",
+        "amount": 3193,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Kitchen repair",
+        "amount": 200,
+        "category": "Other"
+      },
+      {
+        "item": "Gas",
+        "amount": 1043,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Abhishek SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "iphone",
+        "amount": 4400,
+        "category": "Other"
+      },
+      {
+        "item": "veggies / fruits",
+        "amount": 500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Trip",
+        "amount": 4997,
+        "category": "Other"
+      },
+      {
+        "item": "wifi",
+        "amount": 150,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Gas",
+        "amount": 348,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Kotak to axis",
+        "amount": 10500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Done",
+        "amount": 5000,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "september-2024",
+    "month": "September 2024",
+    "sheetName": "September",
+    "summary": {
+      "totalIncome": 28720,
+      "totalExpenses": 447750,
+      "totalSavings": 48000,
+      "savingsRate": 167
+    },
+    "income": {
+      "Abhishek": 15000,
+      "Shrasti": 13720
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Shrasti",
+        "amount": 49585,
+        "category": "Other"
+      },
+      {
+        "item": "Abhi",
+        "amount": 60000,
+        "category": "Other"
+      },
+      {
+        "item": "One Card",
+        "amount": 14000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Shristi",
+        "amount": 13720,
+        "category": "Other"
+      },
+      {
+        "item": "PNB",
+        "amount": 12000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1220,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "PNB Cash",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 14644,
+        "category": "Other"
+      },
+      {
+        "item": "Cosmetics",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Investment - gullak",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 21647,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto/cab",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Oncard",
+        "amount": 18000,
+        "category": "Other"
+      },
+      {
+        "item": "Loan",
+        "amount": 11425,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Maid",
+        "amount": 670,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mummy",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "scty repair",
+        "amount": 3000,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mobile",
+        "amount": 834,
+        "category": "Other"
+      },
+      {
+        "item": "water purifier",
+        "amount": 70,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "PNB",
+        "amount": 1500,
+        "category": "Other"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 310,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Electricity bill",
+        "amount": 431,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 104,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Weekends",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "AC EMI",
+        "amount": 4400,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Maid",
+        "amount": 610,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rashion",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "iphone",
+        "amount": 4400,
+        "category": "Other"
+      },
+      {
+        "item": "Vege / fruit",
+        "amount": 4000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Simpl",
+        "amount": 1300,
+        "category": "Other"
+      },
+      {
+        "item": "Wifi",
+        "amount": 314,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Abhishek Sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "wifi",
+        "amount": 156,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Electricity bill",
+        "amount": 1000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Electricity",
+        "amount": 432,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Axis Cred",
+        "amount": 1325,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Kotak to axis",
+        "amount": 10500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Done",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "Trip",
+        "amount": 2600,
+        "category": "Other"
+      },
+      {
+        "item": "vegetable",
+        "amount": 750,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Kotak",
+        "amount": 9000,
+        "category": "Other"
+      },
+      {
+        "item": "Rashion",
+        "amount": 250,
+        "category": "Other"
+      },
+      {
+        "item": "from S",
+        "amount": 4505,
+        "category": "Other"
+      },
+      {
+        "item": "wifi",
+        "amount": 470,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "SIP",
+        "amount": 9000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "chichekn",
+        "amount": 435,
+        "category": "Other"
+      },
+      {
+        "item": "tfn",
+        "amount": 1000,
+        "category": "Other"
+      },
+      {
+        "item": "REQ",
+        "amount": 5605,
+        "category": "Other"
+      },
+      {
+        "item": "TAKE FROM ONE CARD",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "From one card rewards",
+        "amount": 950,
+        "category": "Other"
+      },
+      {
+        "item": "New req",
+        "amount": 2655,
+        "category": "Other"
+      },
+      {
+        "item": "oNE CARD",
+        "amount": 35600,
+        "category": "Other"
+      },
+      {
+        "item": "oNE CARD TO MAINTAIN",
+        "amount": 36500,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "october-2024",
+    "month": "October 2024",
+    "sheetName": "October",
+    "summary": {
+      "totalIncome": 77000,
+      "totalExpenses": 196631,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 43000,
+      "Shrasti": 34000
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 1200,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Gas",
+        "amount": 424,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Wifi",
+        "amount": 156,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Gas",
+        "amount": 2000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 625,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "AC+Mobile",
+        "amount": 8800,
+        "category": "Other"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 104,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 1700,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 310,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 3000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi",
+        "amount": 312,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "One card",
+        "amount": 20000,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "Stock",
+        "amount": 12345,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "To Abhishek",
+        "amount": 1422,
+        "category": "Other"
+      },
+      {
+        "item": "From Shristi",
+        "amount": 1422,
+        "category": "Other"
+      },
+      {
+        "item": "Remaining",
+        "amount": 28172.5,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Abhishek",
+        "amount": 35000,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Shristi",
+        "amount": 17345,
+        "category": "Other"
+      },
+      {
+        "item": "Strasti to Abhishek Inv",
+        "amount": 6827.5,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek to Shristi",
+        "amount": 11116.5,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Shristi to Abhishek",
+        "amount": 5711,
+        "category": "Other"
+      },
+      {
+        "item": "Final",
+        "amount": 1422,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "november-2024",
+    "month": "November 2024",
+    "sheetName": "November",
+    "summary": {
+      "totalIncome": 77000,
+      "totalExpenses": 193687,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 43000,
+      "Shrasti": 34000
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "electricity",
+        "amount": 2450,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 1200,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Electricty",
+        "amount": 613,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "electricty",
+        "amount": 1225,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 625,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "AC+Mobile",
+        "amount": 4400,
+        "category": "Other"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 104,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 5350,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 310,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 3000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1450,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 1250,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1450,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "To company",
+        "amount": 1800,
+        "category": "Other"
+      },
+      {
+        "item": "sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "One card",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak Gold",
+        "amount": 13058,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak Silver",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "From Abhishek",
+        "amount": 14905,
+        "category": "Other"
+      },
+      {
+        "item": "to Shristi",
+        "amount": 14905,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Remaining",
+        "amount": 32606,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Abhishek",
+        "amount": 25000,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Shristi",
+        "amount": 23058,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "december-2024",
+    "month": "December 2024",
+    "sheetName": "December",
+    "summary": {
+      "totalIncome": 77000,
+      "totalExpenses": 219436,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 43000,
+      "Shrasti": 34000
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "electricity",
+        "amount": 2450,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 1250,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Maid",
+        "amount": 625,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 6688,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 104,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 3300,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 310,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Petrol",
+        "amount": 6000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "To company",
+        "amount": 10800,
+        "category": "Other"
+      },
+      {
+        "item": "sip",
+        "amount": 9000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "One card",
+        "amount": 18000,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak sip",
+        "amount": 5000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "to pnb",
+        "amount": 4618,
+        "category": "Other"
+      },
+      {
+        "item": "Remaining",
+        "amount": 27898,
+        "category": "Other"
+      },
+      {
+        "item": "to shristi",
+        "amount": 3174,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Investment by Abhishek",
+        "amount": 27000,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Shristi",
+        "amount": 33471,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "IN SHRISTI PNB",
+        "amount": 28471,
+        "category": "Other"
+      },
+      {
+        "item": "to pnd new",
+        "amount": 4618,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "january-2025",
+    "month": "January 2025",
+    "sheetName": "January",
+    "summary": {
+      "totalIncome": 120000,
+      "totalExpenses": 240213,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 70000,
+      "Shrasti": 50000
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "electricity",
+        "amount": 2450,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 1250,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "electricty",
+        "amount": 1000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 625,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 6688,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 104,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 3300,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "electricity",
+        "amount": 1000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Gas",
+        "amount": 439,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "water purifier service",
+        "amount": 88,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 310,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 3000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1655,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "gas",
+        "amount": 878,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "to abhishek",
+        "amount": 2647,
+        "category": "Other"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1655,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 6000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "To company",
+        "amount": 10800,
+        "category": "Other"
+      },
+      {
+        "item": "sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Gullak sip",
+        "amount": 5000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "to pnb",
+        "amount": 25286,
+        "category": "Other"
+      },
+      {
+        "item": "Remaining",
+        "amount": 30493,
+        "category": "Other"
+      },
+      {
+        "item": "to shristi",
+        "amount": 21169,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "final Abhishek to shrasti",
+        "amount": 18522,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Abhishek",
+        "amount": 15000,
+        "category": "Other"
+      },
+      {
+        "item": "Investment by Shristi",
+        "amount": 30286,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "IN SHRISTI PNB",
+        "amount": 25286,
+        "category": "Other"
+      },
+      {
+        "item": "to pnd new",
+        "amount": 4618,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "february-2025",
+    "month": "February 2025",
+    "sheetName": "February 2025",
+    "summary": {
+      "totalIncome": 50000,
+      "totalExpenses": 222811,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 50000,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Abhishek",
+        "amount": 50000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1666,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Shrasti",
+        "amount": 54393,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Maid",
+        "amount": 834,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 4684,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 157,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 6873,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Prv. Mnth Amt.",
+        "amount": 1189,
+        "category": "Other"
+      },
+      {
+        "item": "Weekend",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 314,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Gullak",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1670,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "one card",
+        "amount": 3500,
+        "category": "Other"
+      },
+      {
+        "item": "Simple",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "EMI Paid in Jan",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1670,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "To company",
+        "amount": 10800,
+        "category": "Other"
+      },
+      {
+        "item": "SIMPLE 2000",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "Gullak sip",
+        "amount": 5000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "to pnb",
+        "amount": 4203,
+        "category": "Other"
+      },
+      {
+        "item": "ADJUSTED BIKE EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "to shristi",
+        "amount": 13832,
+        "category": "Transfers & Settlement"
+      }
+    ]
+  },
+  {
+    "id": "march-2025",
+    "month": "March 2025",
+    "sheetName": "March 2025",
+    "summary": {
+      "totalIncome": 43500,
+      "totalExpenses": 211708,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 43500,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Abhishek",
+        "amount": 43500,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1666,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Shrasti",
+        "amount": 54666,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 14667,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Maid",
+        "amount": 834,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 4684,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 157,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 5000,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Gas",
+        "amount": 808,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 1500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 314,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Gullak",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1069,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "gas",
+        "amount": 1616,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "one card",
+        "amount": 500,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1069,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Gullak sip",
+        "amount": 5000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "to pnb",
+        "amount": 12975,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "april-2025",
+    "month": "April 2025",
+    "sheetName": "April 25",
+    "summary": {
+      "totalIncome": 10862,
+      "totalExpenses": 634897,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 10862,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Abhishek",
+        "amount": 57000,
+        "category": "Other"
+      },
+      {
+        "item": "deposit",
+        "amount": 31000,
+        "category": "Other"
+      },
+      {
+        "item": "March month",
+        "amount": 9132,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 1666,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Shrasti",
+        "amount": 55600,
+        "category": "Other"
+      },
+      {
+        "item": "to engagment",
+        "amount": 15000,
+        "category": "Other"
+      },
+      {
+        "item": "adv rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "March electricity",
+        "amount": 263.6666667,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Rent",
+        "amount": 14667,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "spare",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "brokerage",
+        "amount": 15500,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 7333,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Maid",
+        "amount": 834,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 4684,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing machine",
+        "amount": 157,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Paid in March",
+        "amount": 8200,
+        "category": "Other"
+      },
+      {
+        "item": "Axis",
+        "amount": 3163,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "FROM salery",
+        "amount": 25862,
+        "category": "Other"
+      },
+      {
+        "item": "Pending from march",
+        "amount": 1195.666667,
+        "category": "Other"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 1000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "from dad",
+        "amount": 15000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "from credit card",
+        "amount": 15000,
+        "category": "Other"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 314,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1069,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "to shri PNB",
+        "amount": 15000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "s axis",
+        "amount": 33242,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Amt with Shr",
+        "amount": 48496,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Axis",
+        "amount": 28496,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Amt with Abhishek",
+        "amount": 64104,
+        "category": "Other"
+      },
+      {
+        "item": "kotak",
+        "amount": 25862,
+        "category": "Other"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1069,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 1000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 1000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "for flat",
+        "amount": 56500,
+        "category": "Other"
+      },
+      {
+        "item": "already [paid",
+        "amount": 15500,
+        "category": "Other"
+      },
+      {
+        "item": "old rent",
+        "amount": 14667,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Dady sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "req",
+        "amount": 471,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "may-2025",
+    "month": "May 2025",
+    "sheetName": "May 25",
+    "summary": {
+      "totalIncome": 46686,
+      "totalExpenses": 312844,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 46686,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "pnb",
+        "amount": 53819,
+        "category": "Other"
+      },
+      {
+        "item": "Dad",
+        "amount": 86000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Req",
+        "amount": 32181,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 46686,
+        "category": "Other"
+      },
+      {
+        "item": "Added in May",
+        "amount": 28000,
+        "category": "Other"
+      },
+      {
+        "item": "Shrasti",
+        "amount": 49508,
+        "category": "Other"
+      },
+      {
+        "item": "Remaininmg",
+        "amount": 4181,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 5000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 5785,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Axis",
+        "amount": 4277,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 410,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Simple",
+        "amount": 2400,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Sid Gift",
+        "amount": 3500,
+        "category": "Other"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 1600,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "To Pnb",
+        "amount": 28000,
+        "category": "Other"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "misc decor",
+        "amount": 947,
+        "category": "Lifestyle & Personal"
+      }
+    ]
+  },
+  {
+    "id": "june-2025",
+    "month": "June 2025",
+    "sheetName": "June 25",
+    "summary": {
+      "totalIncome": 79000,
+      "totalExpenses": 391075,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 79000,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "pnb",
+        "amount": 53819,
+        "category": "Other"
+      },
+      {
+        "item": "Dad",
+        "amount": 86000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Req",
+        "amount": 32181,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 79000,
+        "category": "Other"
+      },
+      {
+        "item": "Added in May",
+        "amount": 28000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Shrasti",
+        "amount": 55400,
+        "category": "Other"
+      },
+      {
+        "item": "Added in june",
+        "amount": 7000,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 5785,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Axis",
+        "amount": 4722,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 4000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Weekend",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 410,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Dad",
+        "amount": 7000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Gold",
+        "amount": 11000,
+        "category": "Other"
+      },
+      {
+        "item": "fd",
+        "amount": 20000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Plants",
+        "amount": 2708,
+        "category": "Other"
+      },
+      {
+        "item": "Broker",
+        "amount": 10000,
+        "category": "Other"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "To Pnb",
+        "amount": 7000,
+        "category": "Other"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      }
+    ]
+  },
+  {
+    "id": "july-2025",
+    "month": "July 2025",
+    "sheetName": "July 2025",
+    "summary": {
+      "totalIncome": 77000,
+      "totalExpenses": 400815,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 77000,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "pnb",
+        "amount": 53819,
+        "category": "Other"
+      },
+      {
+        "item": "Dad",
+        "amount": 86000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Req",
+        "amount": 32181,
+        "category": "Other"
+      },
+      {
+        "item": "Abhishek",
+        "amount": 77000,
+        "category": "Other"
+      },
+      {
+        "item": "Added in May",
+        "amount": 28000,
+        "category": "Other"
+      },
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Shrasti",
+        "amount": 55700,
+        "category": "Other"
+      },
+      {
+        "item": "Added in june",
+        "amount": 7000,
+        "category": "Other"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "electricty",
+        "amount": 6000,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 5785,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Axis",
+        "amount": 12000,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 800,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "sip",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Gold",
+        "amount": 20507,
+        "category": "Other"
+      },
+      {
+        "item": "fd",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Simple",
+        "amount": 2500,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "To Pnb",
+        "amount": 333,
+        "category": "Other"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Abhishek to shrasti",
+        "amount": 13140,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "august-2025",
+    "month": "August 2025",
+    "sheetName": "Aug 25",
+    "summary": {
+      "totalIncome": 127409,
+      "totalExpenses": 173684,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 72000,
+      "Shrasti": 55409
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 6239,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 3785,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Ration",
+        "amount": 4000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "For Trip",
+        "amount": 30000,
+        "category": "Other"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 800,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "SIMPLE",
+        "amount": 2433,
+        "category": "Other"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Gullak",
+        "amount": 11170,
+        "category": "Other"
+      },
+      {
+        "item": "Petrol",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "Amt. Surplus - Shri",
+        "amount": 16000,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 29707,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "september-2025",
+    "month": "September 2025",
+    "sheetName": "Sept 25",
+    "summary": {
+      "totalIncome": 128949,
+      "totalExpenses": 172314,
+      "totalSavings": 50038,
+      "savingsRate": 39
+    },
+    "income": {
+      "Abhishek": 73540,
+      "Shrasti": 55409
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Electricty",
+        "amount": 4354,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Axis",
+        "amount": 6916,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Mobile + Travel",
+        "amount": 3785,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Ration",
+        "amount": 4000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 800,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "SIMPLE",
+        "amount": 600,
+        "category": "Other"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Gullak",
+        "amount": 22660,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "FD",
+        "amount": 12378,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "home decor",
+        "amount": 2500,
+        "category": "Other"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "gas",
+        "amount": 2181,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 27045,
+        "category": "Other"
+      },
+      {
+        "item": "Amt surplus- Abhishek",
+        "amount": 12045,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "october-2025",
+    "month": "October 2025",
+    "sheetName": "Oct 2025 Revised",
+    "summary": {
+      "totalIncome": 89834,
+      "totalExpenses": 100629,
+      "totalSavings": 31459,
+      "savingsRate": 35
+    },
+    "income": {
+      "Abhishek": 40645,
+      "Shrasti": 49189
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "osia saman + mix",
+        "amount": 1600,
+        "category": "Other"
+      },
+      {
+        "item": "Axis",
+        "amount": 3800,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Dad",
+        "amount": 18000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 1800,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Gullak",
+        "amount": 16459,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Ring 2k +5500",
+        "amount": 7500,
+        "category": "Other"
+      },
+      {
+        "item": "Simple",
+        "amount": 990,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Amt. deficit- Shri",
+        "amount": 15630,
+        "category": "Other"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "november-2025",
+    "month": "November 2025",
+    "sheetName": "nov 2025",
+    "summary": {
+      "totalIncome": 128984,
+      "totalExpenses": 195996,
+      "totalSavings": 51438,
+      "savingsRate": 40
+    },
+    "income": {
+      "Abhishek": 75000,
+      "Shrasti": 53984
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 6000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bajaj",
+        "amount": 6471,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 4000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "electricty",
+        "amount": 3220,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 800,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2500,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "fd",
+        "amount": 36438,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Dad EMI",
+        "amount": 3500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "uttu",
+        "amount": 5000,
+        "category": "Other"
+      },
+      {
+        "item": "gas",
+        "amount": 2079,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Maid",
+        "amount": 4000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "MAID NEW",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 28954,
+        "category": "Other"
+      },
+      {
+        "item": "Amt. deficit- Shri",
+        "amount": 22484,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "december-2025",
+    "month": "December 2025",
+    "sheetName": "dec 2025",
+    "summary": {
+      "totalIncome": 125356,
+      "totalExpenses": 172539,
+      "totalSavings": 43162,
+      "savingsRate": 34
+    },
+    "income": {
+      "Abhishek": 70000,
+      "Shrasti": 55356
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 1000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 14148,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bajaj",
+        "amount": 6471,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 5000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 800,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 5000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Gullak",
+        "amount": 28162,
+        "category": "Other"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "cigg",
+        "amount": 1000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Dad EMI",
+        "amount": 3500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1100,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 28954,
+        "category": "Other"
+      },
+      {
+        "item": "Amt surplus- Abhishek",
+        "amount": 13954,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "month": "January 2026",
+    "summary": {
+      "totalIncome": 130356,
+      "totalExpenses": 141879,
+      "totalSavings": 0,
+      "savingsRate": 0
+    },
+    "income": {
+      "Abhishek": 75000,
+      "Shrasti": 55356
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "category": "Housing & Maid",
+        "item": "Maid",
+        "amount": 700
+      },
+      {
+        "category": "Loans & EMIs",
+        "item": "Axis",
+        "amount": 6200
+      },
+      {
+        "category": "Housing & Maid",
+        "item": "Rent",
+        "amount": 15500
+      },
+      {
+        "category": "Loans & EMIs",
+        "item": "Bajaj",
+        "amount": 6750
+      },
+      {
+        "category": "Groceries & Household",
+        "item": "Ration",
+        "amount": 4000
+      },
+      {
+        "category": "Savings & Investments",
+        "item": "SIP",
+        "amount": 15000
+      },
+      {
+        "category": "Utilities & Bills",
+        "item": "electricty",
+        "amount": 1248
+      },
+      {
+        "category": "Housing & Maid",
+        "item": "Washing m rent",
+        "amount": 800
+      },
+      {
+        "category": "Groceries & Household",
+        "item": "Vegetrables",
+        "amount": 2000
+      },
+      {
+        "category": "Utilities & Bills",
+        "item": "Wifi + postpaid",
+        "amount": 1100
+      },
+      {
+        "category": "Transfers & Settlement",
+        "item": "mom",
+        "amount": 4000
+      },
+      {
+        "category": "Loans & EMIs",
+        "item": "Bike",
+        "amount": 7175
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "Auto",
+        "amount": 3000
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "Cosmetic",
+        "amount": 3000
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "Weekend",
+        "amount": 1500
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "Petrol",
+        "amount": 4500
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "Misc",
+        "amount": 2700
+      },
+      {
+        "category": "Savings & Investments",
+        "item": "Comeetee",
+        "amount": 10000
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "Misc",
+        "amount": 2000
+      },
+      {
+        "category": "Savings & Investments",
+        "item": "FD",
+        "amount": 25031
+      },
+      {
+        "category": "Lifestyle & Personal",
+        "item": "cigg",
+        "amount": 2000
+      },
+      {
+        "category": "Loans & EMIs",
+        "item": "Dad EMI",
+        "amount": 3500
+      },
+      {
+        "category": "Utilities & Bills",
+        "item": "wifi+postpaid",
+        "amount": 1100
+      },
+      {
+        "category": "Loans & EMIs",
+        "item": "Bike Insurance",
+        "amount": 5400
+      },
+      {
+        "category": "Utilities & Bills",
+        "item": "water filter + others",
+        "amount": 4500
+      },
+      {
+        "category": "Loans & EMIs",
+        "item": "Bike EMI",
+        "amount": 7175
+      },
+      {
+        "category": "Other",
+        "item": "mobile",
+        "amount": 2000
+      }
+    ],
+    "id": "january-2026"
+  },
+  {
+    "id": "february-2026",
+    "month": "February 2026",
+    "sheetName": "fe 26",
+    "summary": {
+      "totalIncome": 127600,
+      "totalExpenses": 179305,
+      "totalSavings": 50000,
+      "savingsRate": 39
+    },
+    "income": {
+      "Abhishek": 72000,
+      "Shrasti": 55600
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 1000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 7914,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bajaj",
+        "amount": 6750,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 4000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 960,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 4500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Comeetee",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Misc",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "FD",
+        "amount": 25000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Dad EMI",
+        "amount": 3500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "jammu visit",
+        "amount": 3601,
+        "category": "Other"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 29915,
+        "category": "Other"
+      },
+      {
+        "item": "Amt surplus- Abhishek",
+        "amount": 14915,
+        "category": "Other"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "march-2026",
+    "month": "March 2026",
+    "sheetName": "March 2026",
+    "summary": {
+      "totalIncome": 123130,
+      "totalExpenses": 165805,
+      "totalSavings": 43915,
+      "savingsRate": 36
+    },
+    "income": {
+      "Abhishek": 68000,
+      "Shrasti": 55130
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 12100,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 15500,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bajaj",
+        "amount": 7780,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "electricty",
+        "amount": 839,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 960,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 4500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Comeetee",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Misc",
+        "amount": 2500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "FD",
+        "amount": 18915,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "cigg",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Dad EMI",
+        "amount": 3500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "gas",
+        "amount": 2191,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 23885,
+        "category": "Other"
+      },
+      {
+        "item": "Amt surplus- Abhishek",
+        "amount": 8885,
+        "category": "Other"
+      },
+      {
+        "item": "mobile",
+        "amount": 2000,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "april-2026",
+    "month": "April 2026",
+    "sheetName": "April 2026",
+    "summary": {
+      "totalIncome": 75000,
+      "totalExpenses": 150397,
+      "totalSavings": 10431,
+      "savingsRate": 14
+    },
+    "income": {
+      "Abhishek": 75000,
+      "Shrasti": 0
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 0
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 5830,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 17000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bajaj",
+        "amount": 2904,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 960,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "FD",
+        "amount": 10431,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "cigg",
+        "amount": 1000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Dad EMI",
+        "amount": 3500,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Remaining",
+        "amount": 36261,
+        "category": "Other"
+      },
+      {
+        "item": "Amt surplus- Abhishek",
+        "amount": 21261,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "may-2026",
+    "month": "May 2026",
+    "sheetName": "May 2026",
+    "summary": {
+      "totalIncome": 75000,
+      "totalExpenses": 154967,
+      "totalSavings": 9501,
+      "savingsRate": 13
+    },
+    "income": {
+      "Abhishek": 75000,
+      "Shrasti": 53944
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 0,
+      "Shrasti_Required": 82205
+    },
+    "expenses": [
+      {
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Axis",
+        "amount": 9260,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Rent",
+        "amount": 17000,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Bajaj",
+        "amount": 2904,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "electricty",
+        "amount": 3321,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Washing m rent",
+        "amount": 960,
+        "category": "Housing & Maid"
+      },
+      {
+        "item": "Vegetrables",
+        "amount": 2000,
+        "category": "Groceries & Household"
+      },
+      {
+        "item": "Wifi + postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Auto",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Petrol",
+        "amount": 4000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "Comeetee",
+        "amount": 10000,
+        "category": "Savings & Investments"
+      },
+      {
+        "item": "Abhishek to shri",
+        "amount": 28262,
+        "category": "Transfers & Settlement"
+      },
+      {
+        "item": "cigg",
+        "amount": 1500,
+        "category": "Lifestyle & Personal"
+      },
+      {
+        "item": "wifi+postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills"
+      },
+      {
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs"
+      },
+      {
+        "item": "Abhishek insurance",
+        "amount": 1750,
+        "category": "Other"
+      },
+      {
+        "item": "Remaining",
+        "amount": 35761,
+        "category": "Other"
+      },
+      {
+        "item": "Amt surplus- Abhishek",
+        "amount": 20761,
+        "category": "Other"
+      }
+    ]
+  },
+  {
+    "id": "june-2026",
+    "month": "June 2026",
+    "sheetName": "june 2026",
+    "summary": {
+      "totalIncome": 101600,
+      "totalExpenses": 294352,
+      "totalSavings": 15000,
+      "savingsRate": 15
+    },
+    "income": {
+      "Abhishek": 75600,
+      "Shrasti": 26000
+    },
+    "accountSettlement": {
+      "Abhishek_Required": 133574,
+      "Shrasti_Required": 173778
+    },
+    "expenses": [
+      {
+        "id": "old_0_1783450685864",
+        "category": "Housing & Maid",
+        "item": "Maid",
+        "amount": 2000
+      },
+      {
+        "id": "old_1_1783450685864",
+        "category": "Utilities & Bills",
+        "item": "electricity",
+        "amount": 3321
+      },
+      {
+        "id": "old_2_1783450685864",
+        "category": "Loans & EMIs",
+        "item": "Axis",
+        "amount": 5282
+      },
+      {
+        "id": "old_3_1783450685864",
+        "category": "Housing & Maid",
+        "item": "Rent",
+        "amount": 17000
+      },
+      {
+        "id": "old_4_1783450685864",
+        "category": "Loans & EMIs",
+        "item": "Bajaj",
+        "amount": 2904
+      },
+      {
+        "id": "old_5_1783450685864",
+        "category": "Groceries & Household",
+        "item": "Ration",
+        "amount": 3000
+      },
+      {
+        "id": "old_7_1783450685864",
+        "category": "Utilities & Bills",
+        "item": "electricty",
+        "amount": 3321
+      },
+      {
+        "id": "old_8_1783450685864",
+        "category": "Housing & Maid",
+        "item": "Washing m rent",
+        "amount": 960
+      },
+      {
+        "id": "old_9_1783450685864",
+        "category": "Groceries & Household",
+        "item": "Vegetrables",
+        "amount": 1500
+      },
+      {
+        "id": "old_10_1783450685864",
+        "category": "Utilities & Bills",
+        "item": "Wifi + postpaid",
+        "amount": 1700
+      },
+      {
+        "id": "old_11_1783450685864",
+        "category": "Transfers & Settlement",
+        "item": "mom",
+        "amount": 4000
+      },
+      {
+        "id": "old_12_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "travel pune",
+        "amount": 8000
+      },
+      {
+        "id": "old_13_1783450685864",
+        "category": "Loans & EMIs",
+        "item": "Bike",
+        "amount": 7175
+      },
+      {
+        "id": "old_14_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "Auto",
+        "amount": 1500
+      },
+      {
+        "id": "old_15_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "Cosmetic",
+        "amount": 3000
+      },
+      {
+        "id": "old_16_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "Weekend",
+        "amount": 1500
+      },
+      {
+        "id": "old_17_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "Petrol",
+        "amount": 4000
+      },
+      {
+        "id": "old_18_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "Misc",
+        "amount": 2000
+      },
+      {
+        "id": "old_20_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "cigg",
+        "amount": 1500
+      },
+      {
+        "id": "old_21_1783450685864",
+        "category": "Utilities & Bills",
+        "item": "wifi+postpaid",
+        "amount": 1700
+      },
+      {
+        "id": "old_23_1783450685864",
+        "category": "Loans & EMIs",
+        "item": "Bike EMI",
+        "amount": 7175
+      },
+      {
+        "id": "old_25_1783450685864",
+        "category": "Other",
+        "item": "Remaining",
+        "amount": 23290
+      },
+      {
+        "id": "old_29_1783450685864",
+        "category": "Lifestyle & Personal",
+        "item": "Petrol",
+        "amount": 3000
+      },
+      {
+        "id": "old_31_1783450685864",
+        "category": "Housing & Maid",
+        "item": "current in pnb",
+        "amount": 46323
+      },
+      {
+        "id": "old_32_1783450685864",
+        "category": "Other",
+        "item": "final in pnb",
+        "amount": 58831
+      },
+      {
+        "id": "old_19_1783450685864",
+        "category": "Transfers & Settlement",
+        "item": "Abhishek to shri",
+        "amount": 8290
+      },
+      {
+        "id": "old_22_1783450685864",
+        "category": "Other",
+        "item": "Abhishek insurance",
+        "amount": 1750
+      },
+      {
+        "id": "old_24_1783450685864",
+        "category": "Other",
+        "item": "Abhishek insurance",
+        "amount": 1750
+      },
+      {
+        "id": "old_27_1783450685864",
+        "category": "Other",
+        "item": "from Abhishek",
+        "amount": 8290
+      },
+      {
+        "id": "old_26_1783450685864",
+        "category": "Loans & EMIs",
+        "item": "shri axis",
+        "amount": 26000
+      },
+      {
+        "id": "old_28_1783450685864",
+        "category": "Other",
+        "item": "shri expanses",
+        "amount": 21782
+      },
+      {
+        "id": "old_30_1783450685864",
+        "category": "Other",
+        "item": "shri to pnb",
+        "amount": 12508
+      },
+      {
+        "id": "old_6_1783450685864",
+        "category": "Savings & Investments",
+        "item": "SIP",
+        "amount": 15000
+      }
+    ],
+    "sharedExpenses": [
+      {
+        "id": "old_0_1783450685864",
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Housing & Maid",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "old_1_1783450685864",
+        "item": "electricity",
+        "amount": 3321,
+        "category": "Utilities & Bills",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_2_1783450685864",
+        "item": "Axis",
+        "amount": 5282,
+        "category": "Loans & EMIs",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_3_1783450685864",
+        "item": "Rent",
+        "amount": 17000,
+        "category": "Housing & Maid",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_4_1783450685864",
+        "item": "Bajaj",
+        "amount": 2904,
+        "category": "Loans & EMIs",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_5_1783450685864",
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_7_1783450685864",
+        "item": "electricty",
+        "amount": 3321,
+        "category": "Utilities & Bills",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_8_1783450685864",
+        "item": "Washing m rent",
+        "amount": 960,
+        "category": "Housing & Maid",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_9_1783450685864",
+        "item": "Vegetrables",
+        "amount": 1500,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_10_1783450685864",
+        "item": "Wifi + postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_11_1783450685864",
+        "item": "mom",
+        "amount": 4000,
+        "category": "Transfers & Settlement",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_12_1783450685864",
+        "item": "travel pune",
+        "amount": 8000,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_13_1783450685864",
+        "item": "Bike",
+        "amount": 7175,
+        "category": "Loans & EMIs",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_14_1783450685864",
+        "item": "Auto",
+        "amount": 1500,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_15_1783450685864",
+        "item": "Cosmetic",
+        "amount": 3000,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_16_1783450685864",
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_17_1783450685864",
+        "item": "Petrol",
+        "amount": 4000,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_18_1783450685864",
+        "item": "Misc",
+        "amount": 2000,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_20_1783450685864",
+        "item": "cigg",
+        "amount": 1500,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_21_1783450685864",
+        "item": "wifi+postpaid",
+        "amount": 1700,
+        "category": "Utilities & Bills",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_23_1783450685864",
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Loans & EMIs",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_25_1783450685864",
+        "item": "Remaining",
+        "amount": 23290,
+        "category": "Other",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_29_1783450685864",
+        "item": "Petrol",
+        "amount": 3000,
+        "category": "Lifestyle & Personal",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_31_1783450685864",
+        "item": "current in pnb",
+        "amount": 46323,
+        "category": "Housing & Maid",
+        "avi": true,
+        "shrasti": true
+      },
+      {
+        "id": "old_32_1783450685864",
+        "item": "final in pnb",
+        "amount": 58831,
+        "category": "Other",
+        "avi": true,
+        "shrasti": true
+      }
+    ],
+    "individualExpenses": {
+      "Abhishek": [
+        {
+          "id": "old_19_1783450685864",
+          "item": "Abhishek to shri",
+          "amount": 8290,
+          "category": "Transfers & Settlement"
+        },
+        {
+          "id": "old_22_1783450685864",
+          "item": "Abhishek insurance",
+          "amount": 1750,
+          "category": "Other"
+        },
+        {
+          "id": "old_24_1783450685864",
+          "item": "Abhishek insurance",
+          "amount": 1750,
+          "category": "Other"
+        },
+        {
+          "id": "old_27_1783450685864",
+          "item": "from Abhishek",
+          "amount": 8290,
+          "category": "Other"
+        }
+      ],
+      "Shrasti": [
+        {
+          "id": "old_26_1783450685864",
+          "item": "shri axis",
+          "amount": 26000,
+          "category": "Loans & EMIs"
+        },
+        {
+          "id": "old_28_1783450685864",
+          "item": "shri expanses",
+          "amount": 21782,
+          "category": "Other"
+        },
+        {
+          "id": "old_30_1783450685864",
+          "item": "shri to pnb",
+          "amount": 12508,
+          "category": "Other"
+        }
+      ]
+    },
+    "savingsList": [
+      {
+        "id": "old_6_1783450685864",
+        "item": "SIP",
+        "amount": 15000,
+        "category": "Savings & Investments",
+        "avi": true,
+        "shrasti": true
+      }
+    ],
+    "has8SectionModel": true
+  },
+  {
+    "month": "July 2026",
+    "income": {
+      "Abhishek": 84700,
+      "Shrasti": 10700
+    },
+    "expenses": [
+      {
+        "id": "old_0_1783450679472",
+        "category": "Housing & Maid",
+        "item": "Rent",
+        "amount": 17000
+      },
+      {
+        "id": "sec2_1783451037811",
+        "category": "Groceries & Household",
+        "item": "Maid",
+        "amount": 2000
+      },
+      {
+        "id": "sec2_1783451068934",
+        "category": "Groceries & Household",
+        "item": "electricty",
+        "amount": 6789
+      },
+      {
+        "id": "sec2_1783451085785",
+        "category": "Groceries & Household",
+        "item": "Bajaj",
+        "amount": 2904
+      },
+      {
+        "id": "sec2_1783451148445",
+        "category": "Groceries & Household",
+        "item": "Axis",
+        "amount": 7117
+      },
+      {
+        "id": "sec2_1783451166375",
+        "category": "Groceries & Household",
+        "item": "Ration",
+        "amount": 3000
+      },
+      {
+        "id": "sec2_1783451181292",
+        "category": "Groceries & Household",
+        "item": "Vegetrables",
+        "amount": 1500
+      },
+      {
+        "id": "sec2_1783451257611",
+        "category": "Groceries & Household",
+        "item": "Weekend",
+        "amount": 1500
+      },
+      {
+        "id": "sec2_1783451271078",
+        "category": "Groceries & Household",
+        "item": "Washing m rent",
+        "amount": 960
+      },
+      {
+        "id": "sec2_1783451287609",
+        "category": "Groceries & Household",
+        "item": "mom",
+        "amount": 5000
+      },
+      {
+        "id": "sec2_1783451348240",
+        "category": "Groceries & Household",
+        "item": "gas",
+        "amount": 2177
+      },
+      {
+        "id": "sec2_1783451361816",
+        "category": "Groceries & Household",
+        "item": "Bike EMI",
+        "amount": 7175
+      },
+      {
+        "id": "sec2_1783451392624",
+        "category": "Groceries & Household",
+        "item": "Avi insurance",
+        "amount": 1750
+      },
+      {
+        "id": "sec2_1783451895193",
+        "category": "Groceries & Household",
+        "item": "wifi+postpaid",
+        "amount": 1700
+      },
+      {
+        "id": "sec4_abhi_1783451999201",
+        "category": "Lifestyle & Personal",
+        "item": "Petrol",
+        "amount": 4000
+      },
+      {
+        "id": "sec4_abhi_1783452122241",
+        "category": "Lifestyle & Personal",
+        "item": "Misc",
+        "amount": 3000
+      },
+      {
+        "id": "sec4_abhi_1783452142912",
+        "category": "Lifestyle & Personal",
+        "item": "cigg",
+        "amount": 2000
+      },
+      {
+        "id": "sec4_shri_1783452193283",
+        "category": "Lifestyle & Personal",
+        "item": "Cosmetic",
+        "amount": 3000
+      },
+      {
+        "id": "sec4_shri_1783452316419",
+        "category": "Lifestyle & Personal",
+        "item": "Auto",
+        "amount": 2000
+      },
+      {
+        "id": "sec4_shri_1783452743452",
+        "category": "Lifestyle & Personal",
+        "item": "Misc",
+        "amount": 3000
+      },
+      {
+        "id": "sec4_shri_1783452914799",
+        "category": "Lifestyle & Personal",
+        "item": "shopping",
+        "amount": 2828
+      },
+      {
+        "id": "sec5_1783452249267",
+        "category": "Savings & Investments",
+        "item": "Sip",
+        "amount": 15000
+      }
+    ],
+    "id": "july-2026",
+    "summary": {
+      "totalIncome": 95400,
+      "totalExpenses": 80400,
+      "totalSavings": 15000,
+      "savingsRate": 16
+    },
+    "sharedExpenses": [
+      {
+        "id": "old_0_1783450679472",
+        "item": "Rent",
+        "amount": 17000,
+        "category": "Housing & Maid",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451037811",
+        "item": "Maid",
+        "amount": 2000,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451068934",
+        "item": "electricty",
+        "amount": 6789,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451085785",
+        "item": "Bajaj",
+        "amount": 2904,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451148445",
+        "item": "Axis",
+        "amount": 7117,
+        "category": "Groceries & Household",
+        "avi": false,
+        "shrasti": true
+      },
+      {
+        "id": "sec2_1783451166375",
+        "item": "Ration",
+        "amount": 3000,
+        "category": "Groceries & Household",
+        "avi": false,
+        "shrasti": true
+      },
+      {
+        "id": "sec2_1783451181292",
+        "item": "Vegetrables",
+        "amount": 1500,
+        "category": "Groceries & Household",
+        "avi": false,
+        "shrasti": true
+      },
+      {
+        "id": "sec2_1783451257611",
+        "item": "Weekend",
+        "amount": 1500,
+        "category": "Groceries & Household",
+        "avi": false,
+        "shrasti": true
+      },
+      {
+        "id": "sec2_1783451271078",
+        "item": "Washing m rent",
+        "amount": 960,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451287609",
+        "item": "mom",
+        "amount": 5000,
+        "category": "Groceries & Household",
+        "avi": false,
+        "shrasti": true
+      },
+      {
+        "id": "sec2_1783451348240",
+        "item": "gas",
+        "amount": 2177,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451361816",
+        "item": "Bike EMI",
+        "amount": 7175,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451392624",
+        "item": "Avi insurance",
+        "amount": 1750,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      },
+      {
+        "id": "sec2_1783451895193",
+        "item": "wifi+postpaid",
+        "amount": 1700,
+        "category": "Groceries & Household",
+        "avi": true,
+        "shrasti": false
+      }
+    ],
+    "individualExpenses": {
+      "Abhishek": [
+        {
+          "id": "sec4_abhi_1783451999201",
+          "item": "Petrol",
+          "amount": 4000,
+          "category": "Lifestyle & Personal"
+        },
+        {
+          "id": "sec4_abhi_1783452122241",
+          "item": "Misc",
+          "amount": 3000,
+          "category": "Lifestyle & Personal"
+        },
+        {
+          "id": "sec4_abhi_1783452142912",
+          "item": "cigg",
+          "amount": 2000,
+          "category": "Lifestyle & Personal"
+        }
+      ],
+      "Shrasti": [
+        {
+          "id": "sec4_shri_1783452193283",
+          "item": "Cosmetic",
+          "amount": 3000,
+          "category": "Lifestyle & Personal"
+        },
+        {
+          "id": "sec4_shri_1783452316419",
+          "item": "Auto",
+          "amount": 2000,
+          "category": "Lifestyle & Personal"
+        },
+        {
+          "id": "sec4_shri_1783452743452",
+          "item": "Misc",
+          "amount": 3000,
+          "category": "Lifestyle & Personal"
+        },
+        {
+          "id": "sec4_shri_1783452914799",
+          "item": "shopping",
+          "amount": 2828,
+          "category": "Lifestyle & Personal"
+        }
+      ]
+    },
+    "savingsList": [
+      {
+        "id": "sec5_1783452249267",
+        "item": "Sip",
+        "amount": 15000,
+        "category": "Savings & Investments",
+        "avi": true,
+        "shrasti": false
+      }
+    ],
+    "has8SectionModel": true,
+    "accountSettlement": {
+      "Abhishek_Required": 66455,
+      "Shrasti_Required": 26117
+    }
+  }
+]
